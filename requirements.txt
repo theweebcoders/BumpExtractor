@@ -1,0 +1,16 @@
+# Bump Extractor - Python Dependencies
+
+# GUI Framework
+PyQt6>=6.6.0            # Qt6 framework for cross-platform GUI
+Pillow>=10.0.0          # Image processing for video frames
+
+# Video Processing
+opencv-python>=4.8.0    # Frame extraction fallback
+numpy>=1.24.0           # Required by OpenCV
+python-vlc>=3.0.18      # VLC bindings for video playback with audio
+
+# Database
+# SQLite is included in Python standard library
+
+# Utility
+python-dateutil>=2.8.2  # Date/time handling
